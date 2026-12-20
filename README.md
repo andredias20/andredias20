@@ -12,6 +12,12 @@ Toledo, Paraná, Brazil
 
 </div>
 
+## Selected projects
+
+- **[B2B Sync](https://github.com/andredias20/b2b-sync-angular)** — reconciles marketplace sales and payouts, flags discrepancies and handles duplicate webhook events. Built with Java 21, Spring Boot, Angular SSR and Redis. [Architecture decisions](https://github.com/andredias20/b2b-sync-angular/tree/HEAD/docs/decisions)
+- **[Notecraft](https://github.com/andredias20/note-taking)** — a multi-user workspace for notes with an authenticated MCP server. Built with Go, React, TypeScript and PostgreSQL.
+- **[Personal portfolio](https://github.com/andredias20/portifolio-react)** — bilingual PT-BR/EN site with professional background, projects and technical notes. [Visit the site →](https://www.andredcdias.com.br)
+
 ## About
 
 I'm a software developer with experience in business applications, microservices, system integrations and process automation. My background in technical support and infrastructure helps me connect software decisions to operational needs.
@@ -46,12 +52,6 @@ Earlier experience in ERP support and infrastructure, including SQL Server, Wind
 | Web | JavaScript, Razor |
 
 I also configure AI agents and MCP integrations to connect knowledge sources and external tools, and use AI assistance in development.
-
-## Selected projects
-
-- **[Personal portfolio](https://github.com/andredias20/portifolio-react)** — bilingual PT-BR/EN site with professional background, projects and technical notes. [Visit the site →](https://www.andredcdias.com.br)
-- **[Banking API](https://github.com/andredias20/UTFPR-SistemaBancarioAPI)** — academic API project using Java, Spring, H2 and JPA.
-- **[Movie Library](https://github.com/andredias20/MovieLibrary)** — learning project developed during SpringReact week.
 
 ## Let's connect
 
